@@ -36,3 +36,10 @@ UNION ALL
 SELECT 'Products', COUNT(*) FROM Products
 UNION ALL
 SELECT 'Order_Items', COUNT(*) FROM Order_Items;
+
+-- 3. WHERE CLAUSE
+-- Exercise 1: Customers from Bangalore
+
+SELECT *
+FROM Customers
+WHERE city = 'Bangalore';
