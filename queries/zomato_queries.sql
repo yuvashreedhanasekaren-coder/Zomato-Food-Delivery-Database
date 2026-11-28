@@ -49,3 +49,9 @@ WHERE city = 'Bangalore';
 SELECT *
 FROM Customers
 WHERE city != 'Chennai';
+
+-- Exercise 3: Restaurants with rating greater than 4.5
+
+SELECT *
+FROM Restaurants
+WHERE rating > 4.5;
