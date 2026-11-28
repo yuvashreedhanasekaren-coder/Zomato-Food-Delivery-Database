@@ -43,3 +43,9 @@ SELECT 'Order_Items', COUNT(*) FROM Order_Items;
 SELECT *
 FROM Customers
 WHERE city = 'Bangalore';
+
+-- Exercise 2: Customers who are NOT from Chennai
+
+SELECT *
+FROM Customers
+WHERE city != 'Chennai';
