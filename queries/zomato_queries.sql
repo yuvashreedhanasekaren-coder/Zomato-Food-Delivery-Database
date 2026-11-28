@@ -55,3 +55,9 @@ WHERE city != 'Chennai';
 SELECT *
 FROM Restaurants
 WHERE rating > 4.5;
+
+-- Exercise 4: Products with price less than 150
+
+SELECT *
+FROM Products
+WHERE price < 150;
