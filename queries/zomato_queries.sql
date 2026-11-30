@@ -73,3 +73,10 @@ WHERE rating >= 4.5;
 SELECT *
 FROM Products
 WHERE price <= 100;
+
+-- Exercise 7: Customers from Bangalore with customer_id greater than 4
+
+SELECT *
+FROM Customers
+WHERE city = 'Bangalore'
+AND customer_id > 4;
