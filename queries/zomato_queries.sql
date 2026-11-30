@@ -67,3 +67,9 @@ WHERE price < 150;
 SELECT *
 FROM Restaurants
 WHERE rating >= 4.5;
+
+-- Exercise 6: Products priced at 100 or below
+
+SELECT *
+FROM Products
+WHERE price <= 100;
