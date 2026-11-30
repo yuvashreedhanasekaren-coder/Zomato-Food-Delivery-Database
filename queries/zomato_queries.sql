@@ -61,3 +61,9 @@ WHERE rating > 4.5;
 SELECT *
 FROM Products
 WHERE price < 150;
+
+-- Exercise 5: Restaurants with rating greater than or equal to 4.5
+
+SELECT *
+FROM Restaurants
+WHERE rating >= 4.5;
