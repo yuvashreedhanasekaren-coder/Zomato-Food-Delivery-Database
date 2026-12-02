@@ -80,3 +80,10 @@ SELECT *
 FROM Customers
 WHERE city = 'Bangalore'
 AND customer_id > 4;
+
+-- Exercise 8: Customers from Bangalore or Chennai
+
+SELECT *
+FROM Customers
+WHERE city = 'Bangalore'
+OR city = 'Chennai';
