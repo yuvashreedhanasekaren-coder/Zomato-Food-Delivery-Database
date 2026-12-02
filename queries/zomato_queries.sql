@@ -87,3 +87,9 @@ SELECT *
 FROM Customers
 WHERE city = 'Bangalore'
 OR city = 'Chennai';
+
+-- Exercise 9: Customers from selected cities using IN
+
+SELECT *
+FROM Customers
+WHERE city IN ('Bangalore', 'Chennai', 'Vellore');
