@@ -93,3 +93,9 @@ OR city = 'Chennai';
 SELECT *
 FROM Customers
 WHERE city IN ('Bangalore', 'Chennai', 'Vellore');
+
+-- Exercise 10: Products priced between 100 and 250
+
+SELECT *
+FROM Products
+WHERE price BETWEEN 100 AND 250;
