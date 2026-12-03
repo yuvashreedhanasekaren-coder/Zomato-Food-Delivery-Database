@@ -114,3 +114,9 @@ WHERE name LIKE 'S%';
 SELECT *
 FROM Restaurants
 ORDER BY rating DESC;
+
+-- ORDER BY Exercise 2: Restaurants sorted by rating (lowest to highest)
+
+SELECT *
+FROM Restaurants
+ORDER BY rating ASC;
