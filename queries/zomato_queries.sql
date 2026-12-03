@@ -99,3 +99,9 @@ WHERE city IN ('Bangalore', 'Chennai', 'Vellore');
 SELECT *
 FROM Products
 WHERE price BETWEEN 100 AND 250;
+
+-- Exercise 11: Customers whose names start with S
+
+SELECT *
+FROM Customers
+WHERE name LIKE 'S%';
