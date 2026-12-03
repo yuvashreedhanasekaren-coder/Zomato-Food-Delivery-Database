@@ -120,3 +120,9 @@ ORDER BY rating DESC;
 SELECT *
 FROM Restaurants
 ORDER BY rating ASC;
+
+-- DISTINCT 
+-- Exercise 3: Display unique customer cities
+
+SELECT DISTINCT city
+FROM Customers;
