@@ -1,7 +1,7 @@
 -- Zomato Food Delivery Database
 -- SQL Analysis Queries
 
-
+-- --------------------------------------------------------------------------------------------------------------------------------------
 -- 1. Basic SELECT Queries
 -- Display all customer records
 SELECT * FROM Customers;
@@ -21,7 +21,7 @@ SELECT * FROM Products;
 -- Display all order item records
 SELECT * FROM Order_Items;
 
-
+-- ---------------------------------------------------------------------------------------------------------------------------------------------
 -- 2. Database Record Summary
 -- Count total records in all 6 tables
 
@@ -37,6 +37,7 @@ SELECT 'Products', COUNT(*) FROM Products
 UNION ALL
 SELECT 'Order_Items', COUNT(*) FROM Order_Items;
 
+-- ---------------------------------------------------------------------------------------------------------------------------------
 -- 3. WHERE CLAUSE
 -- Exercise 1: Customers from Bangalore
 
@@ -105,3 +106,11 @@ WHERE price BETWEEN 100 AND 250;
 SELECT *
 FROM Customers
 WHERE name LIKE 'S%';
+
+-- -----------------------------------------------------------------------------------------------------------------------------------------
+-- ORDER BY 
+-- Exercise 1: Restaurants sorted by rating (highest to lowest)
+
+SELECT *
+FROM Restaurants
+ORDER BY rating DESC;
