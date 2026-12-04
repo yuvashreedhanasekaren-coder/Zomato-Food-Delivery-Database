@@ -126,3 +126,10 @@ ORDER BY rating ASC;
 
 SELECT DISTINCT city
 FROM Customers;
+
+-- LIMIT Exercise 4: Top 3 highest-rated restaurants
+
+SELECT *
+FROM Restaurants
+ORDER BY rating DESC
+LIMIT 3;
