@@ -115,21 +115,29 @@ SELECT *
 FROM Restaurants
 ORDER BY rating DESC;
 
--- ORDER BY Exercise 2: Restaurants sorted by rating (lowest to highest)
+-- Exercise 2: Restaurants sorted by rating (lowest to highest)
 
 SELECT *
 FROM Restaurants
 ORDER BY rating ASC;
 
 -- DISTINCT 
--- Exercise 3: Display unique customer cities
+-- Exercise 1: Display unique customer cities
 
 SELECT DISTINCT city
 FROM Customers;
 
--- LIMIT Exercise 4: Top 3 highest-rated restaurants
+-- LIMIT 
+-- Exercise 1: Top 3 highest-rated restaurants
 
 SELECT *
 FROM Restaurants
 ORDER BY rating DESC
 LIMIT 3;
+
+-- Aggregate
+-- Exercise 1: Count total customers
+
+SELECT COUNT(*) AS Total_Customers
+FROM Customers;
+
