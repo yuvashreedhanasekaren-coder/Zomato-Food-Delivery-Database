@@ -141,3 +141,7 @@ LIMIT 3;
 SELECT COUNT(*) AS Total_Customers
 FROM Customers;
 
+-- Exercise 2: Calculate total order amount
+
+SELECT SUM(amount) AS Total_Revenue
+FROM Orders;
