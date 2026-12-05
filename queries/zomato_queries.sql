@@ -156,3 +156,8 @@ SELECT
     SUM(amount) AS Total_Revenue,
     AVG(amount) AS Average_Order_Amount
 FROM Orders;
+
+-- Exercise 4: Find minimum order amount
+
+SELECT MIN(amount) AS Minimum_Order_Amount
+FROM Orders;
