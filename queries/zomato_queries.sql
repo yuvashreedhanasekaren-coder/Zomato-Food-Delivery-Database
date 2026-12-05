@@ -145,3 +145,14 @@ FROM Customers;
 
 SELECT SUM(amount) AS Total_Revenue
 FROM Orders;
+
+-- Exercise 3: Calculate average order amount
+
+SELECT AVG(amount) AS Average_Order_Amount
+FROM Orders;
+
+SELECT
+    COUNT(*) AS Total_Orders,
+    SUM(amount) AS Total_Revenue,
+    AVG(amount) AS Average_Order_Amount
+FROM Orders;
