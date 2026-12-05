@@ -161,3 +161,8 @@ FROM Orders;
 
 SELECT MIN(amount) AS Minimum_Order_Amount
 FROM Orders;
+
+-- Exercise 5: Find maximum order amount
+
+SELECT MAX(amount) AS Maximum_Order_Amount
+FROM Orders;
