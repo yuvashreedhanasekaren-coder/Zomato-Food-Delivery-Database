@@ -166,3 +166,11 @@ FROM Orders;
 
 SELECT MAX(amount) AS Maximum_Order_Amount
 FROM Orders;
+
+-------------------------------------------------------------------------------------------------------------------------------------------------
+-- GROUP BY
+
+SELECT customer_id, SUM(amount)
+FROM Orders
+WHERE amount > 200
+GROUP BY customer_id;
