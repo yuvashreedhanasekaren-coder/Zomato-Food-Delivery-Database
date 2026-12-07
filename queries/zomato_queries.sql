@@ -181,3 +181,9 @@ GROUP BY customer_id;
 SELECT customer_id, COUNT(*) AS total_orders
 FROM Orders
 GROUP BY customer_id;
+
+-- Exercise 2: Total Spending Per Customer
+
+SELECT customer_id, SUM(amount) AS total_spent
+FROM Orders
+GROUP BY customer_id;
