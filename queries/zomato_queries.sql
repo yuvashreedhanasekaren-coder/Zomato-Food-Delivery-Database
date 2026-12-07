@@ -169,8 +169,15 @@ FROM Orders;
 
 -------------------------------------------------------------------------------------------------------------------------------------------------
 -- GROUP BY
+-- Sample 
 
 SELECT customer_id, SUM(amount)
 FROM Orders
 WHERE amount > 200
+GROUP BY customer_id;
+
+-- Exercise 1: Count Orders Per Customer
+
+SELECT customer_id, COUNT(*) AS total_orders
+FROM Orders
 GROUP BY customer_id;
