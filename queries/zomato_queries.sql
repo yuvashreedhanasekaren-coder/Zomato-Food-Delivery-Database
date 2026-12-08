@@ -194,8 +194,14 @@ SELECT customer_id, AVG(amount) AS average_order_amount
 FROM Orders
 GROUP BY customer_id;
 
--- GROUP BY Practical 4: Highest Order Amount Per Customer
+-- Exercise 4: Highest Order Amount Per Customer
 
 SELECT customer_id, MAX(amount) AS highest_order_amount
+FROM Orders
+GROUP BY customer_id;
+
+-- Exercise 5: Lowest Order Amount Per Customer
+
+SELECT customer_id, MIN(amount) AS lowest_order_amount
 FROM Orders
 GROUP BY customer_id;
