@@ -205,3 +205,10 @@ GROUP BY customer_id;
 SELECT customer_id, MIN(amount) AS lowest_order_amount
 FROM Orders
 GROUP BY customer_id;
+
+-- Exercise 6: Rank Customers by Order Count
+
+SELECT customer_id, COUNT(*) AS total_orders
+FROM Orders
+GROUP BY customer_id
+ORDER BY total_orders DESC;
