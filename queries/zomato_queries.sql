@@ -219,3 +219,10 @@ SELECT customer_id, COUNT(*) AS total_orders
 FROM Orders
 GROUP BY customer_id
 HAVING COUNT(*) > 1;
+
+-- Exercise 8: Customers Spending More Than 1000
+
+SELECT customer_id, SUM(amount) AS total_spent
+FROM Orders
+GROUP BY customer_id
+HAVING SUM(amount) > 1000;
