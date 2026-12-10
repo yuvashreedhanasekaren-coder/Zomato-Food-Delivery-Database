@@ -212,3 +212,10 @@ SELECT customer_id, COUNT(*) AS total_orders
 FROM Orders
 GROUP BY customer_id
 ORDER BY total_orders DESC;
+
+-- Exercise 7: Customers With Multiple Orders
+
+SELECT customer_id, COUNT(*) AS total_orders
+FROM Orders
+GROUP BY customer_id
+HAVING COUNT(*) > 1;
