@@ -249,3 +249,15 @@ SELECT customer_id, amount, COUNT(*) AS order_count
 FROM Orders
 GROUP BY customer_id, amount
 ORDER BY customer_id, amount;
+
+-- GROUP BY with JOIN 
+-- Exercise 1
+
+SELECT
+    c.customer_id,
+    COUNT(o.order_id) AS total_orders
+FROM Customers c
+INNER JOIN Orders o
+    ON c.customer_id = o.customer_id
+GROUP BY c.customer_id
+ORDER BY total_orders DESC;
