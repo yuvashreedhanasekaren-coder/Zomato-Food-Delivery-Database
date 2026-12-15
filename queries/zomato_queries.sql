@@ -233,3 +233,11 @@ SELECT customer_id, AVG(amount) AS average_order_amount
 FROM Orders
 GROUP BY customer_id
 HAVING AVG(amount) > 500;
+
+-- Exercise 10: Sorted High-Spending Customers
+
+SELECT customer_id, SUM(amount) AS total_spent
+FROM Orders
+GROUP BY customer_id
+HAVING SUM(amount) > 1000
+ORDER BY total_spent DESC;
