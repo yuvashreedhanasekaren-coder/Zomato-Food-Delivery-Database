@@ -241,3 +241,11 @@ FROM Orders
 GROUP BY customer_id
 HAVING SUM(amount) > 1000
 ORDER BY total_spent DESC;
+
+-- GROUP BY Multiple Columns 
+-- Exercise 1
+
+SELECT customer_id, amount, COUNT(*) AS order_count
+FROM Orders
+GROUP BY customer_id, amount
+ORDER BY customer_id, amount;
