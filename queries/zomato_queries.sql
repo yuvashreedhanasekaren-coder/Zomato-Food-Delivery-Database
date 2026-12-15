@@ -261,3 +261,13 @@ INNER JOIN Orders o
     ON c.customer_id = o.customer_id
 GROUP BY c.customer_id
 ORDER BY total_orders DESC;
+
+-- GROUP BY with Date Functions 
+-- Exercise 1
+
+SELECT
+    DATE(order_date) AS order_day,
+    COUNT(*) AS total_orders
+FROM Orders
+GROUP BY DATE(order_date)
+ORDER BY order_day;
