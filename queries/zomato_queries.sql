@@ -288,3 +288,14 @@ GROUP BY
 ORDER BY
     order_year,
     order_month;
+
+-- GROUP BY with Date Functions 
+-- Exercise 3
+-- Count orders by weekday
+
+SELECT
+    DAYNAME(order_date) AS order_day,
+    COUNT(*) AS total_orders
+FROM Orders
+GROUP BY DAYNAME(order_date)
+ORDER BY DAYOFWEEK(order_date);
