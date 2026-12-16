@@ -264,6 +264,7 @@ ORDER BY total_orders DESC;
 
 -- GROUP BY with Date Functions 
 -- Exercise 1
+-- Count orders per date
 
 SELECT
     DATE(order_date) AS order_day,
@@ -271,3 +272,19 @@ SELECT
 FROM Orders
 GROUP BY DATE(order_date)
 ORDER BY order_day;
+
+-- GROUP BY with Date Functions
+-- Exercise 2
+-- Count orders per month
+
+SELECT
+    YEAR(order_date) AS order_year,
+    MONTH(order_date) AS order_month,
+    COUNT(*) AS total_orders
+FROM Orders
+GROUP BY
+    YEAR(order_date),
+    MONTH(order_date)
+ORDER BY
+    order_year,
+    order_month;
