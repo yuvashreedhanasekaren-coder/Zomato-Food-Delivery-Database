@@ -299,3 +299,19 @@ SELECT
 FROM Orders
 GROUP BY DAYNAME(order_date)
 ORDER BY DAYOFWEEK(order_date);
+
+-- Conditional Aggregation 
+-- Exercise 1
+-- Count orders by amount category
+
+SELECT
+    COUNT(CASE
+        WHEN amount < 500 THEN 1
+    END) AS low_value_orders,
+    COUNT(CASE
+        WHEN amount BETWEEN 500 AND 1000 THEN 1
+    END) AS medium_value_orders,
+    COUNT(CASE
+        WHEN amount > 1000 THEN 1
+    END) AS high_value_orders
+FROM Orders;
