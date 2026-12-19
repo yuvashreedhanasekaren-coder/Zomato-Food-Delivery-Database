@@ -325,3 +325,16 @@ SELECT
     SUM(CASE WHEN amount BETWEEN 500 AND 1000 THEN amount ELSE 0 END) AS medium_value_sales,
     SUM(CASE WHEN amount > 1000 THEN amount ELSE 0 END) AS high_value_sales
 FROM Orders;
+
+-- Conditional Aggregation 
+-- Exercise 3
+-- Count orders and calculate sales by amount category
+
+SELECT
+    COUNT(CASE WHEN amount < 500 THEN 1 END) AS low_orders,
+    SUM(CASE WHEN amount < 500 THEN amount ELSE 0 END) AS low_sales,
+    COUNT(CASE WHEN amount BETWEEN 500 AND 1000 THEN 1 END) AS medium_orders,
+    SUM(CASE WHEN amount BETWEEN 500 AND 1000 THEN amount ELSE 0 END) AS medium_sales,
+    COUNT(CASE WHEN amount > 1000 THEN 1 END) AS high_orders,
+    SUM(CASE WHEN amount > 1000 THEN amount ELSE 0 END) AS high_sales
+FROM Orders;
